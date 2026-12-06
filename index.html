@@ -258,6 +258,8 @@
   .ieee-photos img { aspect-ratio:4/5; object-fit:cover; }
   @media (max-width:720px) { .research { grid-template-columns:1fr; } }
   .logo { font-family:"Fraunces", serif; font-style:italic; font-weight:700; color:var(--pink) !important; font-size:1.5rem; letter-spacing:-0.01em; }
+  .golf .intro { max-width:none; }
+  #green { aspect-ratio:900/320; }
 </style>
 </head>
 <body>
@@ -565,7 +567,9 @@
 
   // mini golf
   var cv=document.getElementById('green'); if(!cv)return;
-  var g=cv.getContext('2d'), W=cv.width, H=cv.height, R=9, HR=15;
+  var g=cv.getContext('2d'), W=900, H=320, R=9, HR=15;
+  function fit(){var dpr=Math.max(1,window.devicePixelRatio||1),cw=cv.clientWidth||W,ch=cw*H/W;cv.width=Math.round(cw*dpr);cv.height=Math.round(ch*dpr);g.setTransform(cv.width/W,0,0,cv.height/H,0,0);g.imageSmoothingEnabled=true}
+  fit();addEventListener('resize',fit);
   var ball, hole, vel, drag=null, strokes=0, sunk=false, msg='';
   var sEl=document.getElementById('strokes');
   function rnd(a,b){return a+Math.random()*(b-a)}
