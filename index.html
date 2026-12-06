@@ -234,7 +234,8 @@
   .hero { grid-template-columns:1fr clamp(240px, 24vw, 420px); }
   .photo-wrap, .portrait { width:clamp(240px, 24vw, 420px); height:clamp(240px, 24vw, 420px); }
   .hero p { max-width:44em; }
-  .flip-grid { grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); }
+  .flip-grid { grid-template-columns:repeat(2, 1fr); }
+  @media (min-width:1500px) { .flip-grid { grid-template-columns:repeat(4, 1fr); } }
   .paper-more { grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); }
   .job { grid-template-columns:clamp(170px, 14vw, 240px) 1fr; }
   .job-photo { max-width:clamp(400px, 34vw, 640px); }
@@ -252,6 +253,10 @@
   .job-photos .job-photo { max-width:none; margin:0; }
   .job-photos img { aspect-ratio:4/3; object-fit:cover; }
   @media (max-width:720px) { .job-photos { grid-template-columns:1fr; } }
+  .research { grid-template-columns:1.1fr 1fr; }
+  .ieee-photos { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .ieee-photos img { aspect-ratio:4/5; object-fit:cover; }
+  @media (max-width:720px) { .research { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -405,10 +410,16 @@
         <p>With R. Citro and N. Tadayon. Pages 2482-2486. I presented it at the conference in March 2026.</p>
         <a href="https://doi.org/10.1109/SOUTHEASTCON63549.2026.11476628">Read it on IEEE Xplore</a>
       </div>
-      <figure>
-        <img src="images/ieee.jpg" alt="Emma at IEEE SoutheastCon 2026">
-        <figcaption>At IEEE SoutheastCon in Huntsville, Alabama, March 2026</figcaption>
-      </figure>
+      <div class="ieee-photos">
+        <figure>
+          <img src="images/ieee-podium.jpg" alt="Emma presenting at the podium at IEEE SoutheastCon 2026">
+          <figcaption>Presenting at IEEE SoutheastCon 2026</figcaption>
+        </figure>
+        <figure>
+          <img src="images/ieee.jpg" alt="Emma at IEEE SoutheastCon 2026">
+          <figcaption>Huntsville, Alabama, March 2026</figcaption>
+        </figure>
+      </div>
     </div>
     <div class="paper-more">
       <div class="pm reveal">
