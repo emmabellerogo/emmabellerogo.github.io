@@ -562,7 +562,7 @@
   document.querySelectorAll('.flip').forEach(function(c){
     function t(){c.classList.toggle('flipped')}
     c.addEventListener('click',function(ev){if(ev.target.closest('a'))return;t()});
-    c.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();t()}});
+    c.addEventListener('keydown',function(ev){if(ev.target!==c)return;if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();t()}});
   });
 
   // mini golf
