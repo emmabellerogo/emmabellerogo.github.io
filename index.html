@@ -303,7 +303,7 @@
       <div>
         <h3>Engineering Knowledge Intern, PING</h3>
         <p class="where">Phoenix, Arizona</p>
-        <p>I build internal tools and AI agents for engineering teams, and help manage the system where engineering documents and know-how live, so people can find what they need faster.</p>
+        <p>I build internal web apps for engineering teams with Claude Code and subagents (React, PostgreSQL, Docker, Kubernetes), plus AI agents with the Claude Agent SDK and Copilot Studio. I test every agent on a set of questions before anyone relies on it. I also help manage the system where engineering documents and know-how live, so people can find what they need faster.</p>
         <div class="job-photos">
           <figure class="job-photo">
             <img src="images/ping-interns.jpg" alt="PING intern cohort outside the PING building">
@@ -341,7 +341,7 @@
       <div class="school-grid">
         <div>
           <h4>Senior capstone, team lead</h4>
-          <p>Leading a four-person team building a flexbox layout engine in Ada/SPARK, with no heap and formal contracts checked in CI. I run our meetings, planning and weekly reports, and I code too. Part of the GNAT Academic Program.</p>
+          <p>Leading a four-person team building a flexbox layout engine in Ada/SPARK, with no heap and formal contracts checked in CI. I run our meetings, planning and weekly reports, review the team's pull requests, and wrote much of the core layout algorithm and its SPARK proofs. Part of the GNAT Academic Program.</p>
           <a class="go" href="https://github.com/emmabellerogo/boxflex">Code</a>
         </div>
         <div>
@@ -453,10 +453,42 @@
     <h2>Projects</h2>
     <p class="intro">Tap a card to flip it.</p>
     <div class="flip-grid">
-      <div class="flip reveal" tabindex="0" role="button" aria-label="Income Insight: flip for details">
+      <div class="flip reveal" tabindex="0" role="button" aria-label="boxflex: flip for details">
         <div class="flip-inner">
           <div class="face front">
             <span class="num">01</span>
+            <h3>boxflex</h3>
+            <p>A flexbox layout engine with no floats, no heap, and proven geometry.</p>
+            <ul class="pills"><li>Ada</li><li>SPARK</li><li>GitHub Actions</li></ul>
+            <span class="hint">flip &#8635;</span>
+          </div>
+          <div class="face back">
+            <h3>boxflex</h3>
+            <p>My senior capstone, mentored by AdaCore. As team lead I wrote much of the core algorithm (grow, shrink, wrap, alignment, auto-size) and its SPARK proofs, cutting unproved checks from 19 to 1. Its layouts match Chrome within one fixed-point step.</p>
+            <div class="links"><a class="go" href="https://github.com/emmabellerogo/boxflex">Code</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="flip reveal" tabindex="0" role="button" aria-label="FineTuneFleet: flip for details">
+        <div class="flip-inner">
+          <div class="face front">
+            <span class="num">02</span>
+            <h3>FineTuneFleet</h3>
+            <p>Is a small fine-tuned model good enough to catch spam and scam texts?</p>
+            <ul class="pills"><li>Hugging Face</li><li>PyTorch</li><li>FastAPI</li><li>Supabase</li></ul>
+            <span class="hint">flip &#8635;</span>
+          </div>
+          <div class="face back">
+            <h3>FineTuneFleet</h3>
+            <p>I fine-tuned DistilBERT on 5,574 SMS messages: spam F1 of 0.94 on held-out data, against 0.51 for a zero-shot baseline. Served on Render with FastAPI, with every prediction logged to Supabase and a Streamlit dashboard.</p>
+            <div class="links"><a class="go" href="https://finetunefleet-eddusrjp6wwepjh79cpuus.streamlit.app/">Live app</a><a class="go" href="https://github.com/emmabellerogo/finetunefleet">Code</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="flip reveal" tabindex="0" role="button" aria-label="Income Insight: flip for details">
+        <div class="flip-inner">
+          <div class="face front">
+            <span class="num">03</span>
             <h3>Income Insight</h3>
             <p>Can a neural network predict income fairly, and honestly say how sure it is?</p>
             <ul class="pills"><li>PyTorch</li><li>FastAPI</li><li>Streamlit</li><li>Supabase</li></ul>
@@ -472,7 +504,7 @@
       <div class="flip reveal" tabindex="0" role="button" aria-label="TrioFormer: flip for details">
         <div class="flip-inner">
           <div class="face front">
-            <span class="num">02</span>
+            <span class="num">04</span>
             <h3>TrioFormer</h3>
             <p>Three famous language models, side by side, plus one I built from scratch.</p>
             <ul class="pills"><li>PyTorch</li><li>Hugging Face</li><li>FastAPI</li><li>Streamlit</li></ul>
@@ -488,7 +520,7 @@
       <div class="flip reveal" tabindex="0" role="button" aria-label="Theme park review analytics: flip for details">
         <div class="flip-inner">
           <div class="face front">
-            <span class="num">03</span>
+            <span class="num">05</span>
             <h3>Theme park review analytics</h3>
             <p>What do 42,000+ Disneyland reviews actually complain about?</p>
             <ul class="pills"><li>SQL</li><li>BigQuery</li><li>Tableau</li></ul>
@@ -504,7 +536,7 @@
       <div class="flip reveal" tabindex="0" role="button" aria-label="Machine learning on an Arduino: flip for details">
         <div class="flip-inner">
           <div class="face front">
-            <span class="num">04</span>
+            <span class="num">06</span>
             <h3>Machine learning on an Arduino</h3>
             <p>Tiny models on a tiny board.</p>
             <ul class="pills"><li>TensorFlow Lite</li><li>C++</li><li>Embedded ML</li></ul>
@@ -524,7 +556,7 @@
     <p class="label">my toolbox</p>
     <h2>Tools I use</h2>
     <div class="tools">
-      <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>NumPy / SciPy</span><span>SQL / PostgreSQL</span><span>BigQuery</span><span>Tableau</span><span>Power BI</span><span>FastAPI</span><span>Streamlit</span><span>C / C++</span><span>Ada / SPARK</span><span>React</span><span>Docker</span><span>Git</span><span>Claude Code</span><span>GitHub Copilot</span>
+      <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>NumPy / SciPy</span><span>SQL / PostgreSQL</span><span>BigQuery</span><span>Tableau</span><span>Power BI</span><span>FastAPI</span><span>Streamlit</span><span>C / C++</span><span>Ada / SPARK</span><span>React</span><span>Docker</span><span>Kubernetes</span><span>Git</span><span>Hugging Face</span><span>Claude Code</span><span>Claude Agent SDK</span><span>GitHub Copilot</span>
     </div>
   </section>
 
